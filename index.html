@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="fontawsome/css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+  <title> What's For Dinner</title>
+  <link rel="icon" href="image/favicon.png" type="image/png">
+
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-md bg-white">
+    <div class="container-fluid py-2">
+      <a class="navbar-brand d-flex align-items-center " href="#">
+        <div class="rounded-circle me-3">
+          <i class="fa-solid fa-utensils text-white"></i>
+        </div>
+        <div>
+          <h1 class="m-0"> What's For Dinner</h1>
+          <p class="m-0">Your daily meal inspiration</p>
+        </div>
+      </a>
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse position-relative" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="#"><i class="fa-solid fa-bookmark me-2"></i><span>Saved Recipes</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="#"><i class="fa-solid fa-clock-rotate-left me-2"></i><span>Recent</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="#"><i class="fa-solid fa-gear me-2"></i><span>Settings</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="#">
+              <div class="rounded-circle me-2">
+                <img src="image/avatar-4.jpg" alt="" class="w-100 h-100 rounded-circle">
+              </div><span>Profile</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+  <!-----------------------------------end nav---------------------->
+
+  <section id="food">
+    <div class="container-fluid">
+      <div class="row bg-white g-0 overflow-hidden">
+        <div class="col-xl-5 col-12 position-relative meal-image">
+          <div class="image">
+            <img src="" alt="" class="w-100 h-100" id="image">
+          </div>
+          <div class="container position-absolute">
+            <div class="row row-cols-3">
+              <div class="col text-center">
+                <i class="fa-solid fa-clock text-orange"></i>
+                <span class="d-block">Prep Time</span>
+                <span id="prep-time"></span>
+              </div>
+              <div class="col text-center">
+                <i class="fa-solid fa-fire-burner text-red"></i>
+                <span class="d-block">Cook Time</span>
+                <span id="cook-time"></span>
+              </div>
+              <div class="col text-center">
+                <i class="fa-solid fa-users text-blue"></i>
+                <span class="d-block">Servings</span>
+                <span id="servings-people"></span>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center bg-white rounded-pill position-absolute">
+            <i class="fa-solid fa-star me-2 text-gold"></i>
+            <span class="me-2" id="rating"></span>
+            <span id="reviews"></span>
+          </div>
+        </div>
+
+        <div class="col-xl-7 col-12 content h-100 overflow-y-auto">
+          <div class="px-4">
+            <div class="d-flex">
+              <span class="rounded-pill bg-green text-green me-2" id="difficulty"></span>
+              <span class="rounded-pill bg-blue text-blue" id="category"></span>
+            </div>
+            <div class="meal-title d-flex justify-content-between mt-2 ">
+              <div>
+                <h2 id="title"></h2>
+                <p id="description"></p>
+              </div>
+              <div>
+                <span class="me-2"><i class="fa-solid fa-bookmark"></i></span>
+                <span> <i class="fa-solid fa-share-nodes"></i></span>
+              </div>
+            </div>
+            <div id="time-warning" class="mb-4">
+              <div class="d-flex align-items-center mt-3">
+                <i class="fa-solid fa-triangle-exclamation text-red me-2 fs-5"></i>
+                <div>
+                  <h3>Extended Preparation Time</h3>
+                  <p class="m-0 text-red">Add grilled chicken or chickpeas for extra protein</p>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="m-2 nav-tab">
+              <ul class="nav pb-3 justify-content-center mb-3 position-relative" id="pills-tab" role="tablist">
+                <li class="nav-item " role="presentation">
+                  <a class="nav-link active text-body-secondary" id="pills-Ingredients-tab" data-bs-toggle="pill"
+                    data-bs-target="#pills-Ingredients" role="tab" aria-controls="pills-Ingredients"
+                    aria-selected="true">
+                    <i class="fa-solid fa-list-check"></i> Ingredients
+                  </a>
+                </li>
+
+                <li class="nav-item " role="presentation">
+                  <a class="nav-link text-body-secondary" id="pills-Instructions-tab" data-bs-toggle="pill"
+                    data-bs-target="#pills-Instructions" role="tab" aria-controls="pills-Instructions"
+                    aria-selected="false">
+                    <i class="fa-solid fa-book-open"></i> Instructions
+                  </a>
+                </li>
+
+                <li class="nav-item " role="presentation">
+                  <a class="nav-link text-body-secondary" id="pills-Nutrition-tab" data-bs-toggle="pill"
+                    data-bs-target="#pills-Nutrition" role="tab" aria-controls="pills-Nutrition" aria-selected="false">
+                    <i class="fa-solid fa-chart-pie"></i> Nutrition
+                  </a>
+                </li>
+
+                <li class="nav-item " role="presentation">
+                  <a class="nav-link text-body-secondary" id="pills-ChefsTips-tab" data-bs-toggle="pill"
+                    data-bs-target="#pills-ChefsTips" role="tab" aria-controls="pills-ChefsTips" aria-selected="false">
+                    <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+                  </a>
+                </li>
+              </ul>
+
+              <div class="tab-content  mt-4" id="pills-tabContent">
+                <div class="tab-pane show active" id="pills-Ingredients" role="tabpanel"
+                  aria-labelledby="pills-Ingredients-tab">
+
+                  <div class="ingredients">
+                    <ul id="ingredients-list">
+
+                      <li>
+                        <div>
+                          <span class="text-white rounded-circle me-2 my-4">2</span>
+                          <span>
+
+                          </span>
+                        </div>
+                      </li>
+
+
+                    </ul>
+                  </div>
+
+                </div>
+
+                <div class="tab-pane position-relative" id="pills-Instructions" role="tabpanel" aria-labelledby="pills-Instructions-tab">
+                  <div class="instructions">
+                    <ul id="instructions-list">
+
+                      <li>
+                        <div class="d-flex align-items-center">
+                          <span class="text-white me-2">2</span>
+                          <p class="text-body-secondary m-0 ">
+                          </p>
+                        </div>
+                      </li>
+
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="tab-pane " id="pills-Nutrition" role="tabpanel" aria-labelledby="pills-Nutrition-tab">
+                  <div class="nutrition container-fluid">
+                    <div class="row row-cols-lg-2 row-cols-1">
+                      <div class="col meal-info mb-3">
+                        <div class="d-flex align-items-center justify-content-between">
+                          <div class="">
+                            <span class="icon bg-orange me-2"><i class="fa-solid fa-fire text-orange2"></i></span>
+                            <span>Calories</span>
+                          </div>
+                          <span class="text-dark" id="calories"></span>
+                        </div>
+
+                      </div>
+                      <div class="col meal-info mb-3">
+                        <div class="d-flex align-items-center justify-content-between">
+                          <div class="">
+                            <span class="icon bg-blue me-2"><i class="fa-solid fa-dumbbell text-blue"></i></span>
+                            <span>Protein</span>
+                          </div>
+                          <span class="text-dark" id="protein"></span>
+                        </div>
+
+                      </div>
+                      <div class="col meal-info mb-3">
+                        <div class="d-flex align-items-center justify-content-between">
+                          <div class="">
+                            <span class="icon bg-yellow me-2"><i class="fa-solid fa-wheat-awn text-yellow"></i></span>
+                            <span>Carbohydrates</span>
+                          </div>
+                          <span class="text-dark" id="carbohydrates"></span>
+                        </div>
+
+                      </div>
+                      <div class="col meal-info mb-3">
+                        <div class="d-flex align-items-center justify-content-between">
+                          <div class="">
+                            <span class="icon bg-red me-2"><i class="fa-solid fa-droplet text-red"></i></span>
+                            <span>Fat</span>
+                          </div>
+                          <span class="text-dark" id="fat"></span>
+                        </div>
+
+                      </div>
+                      <div class="col meal-info mb-3">
+                        <div class="d-flex align-items-center justify-content-between">
+                          <div class="">
+                            <span class="icon bg-green me-2"><i class="fa-solid fa-seedling text-green"></i></span>
+                            <span>Fiber</span>
+                          </div>
+                          <span class="text-dark" id="fiber"></span>
+                        </div>
+
+                      </div>
+                      <div class="col meal-info mb-3">
+                        <div class="d-flex align-items-center justify-content-between">
+                          <div class="">
+                            <span class="icon bg-pink me-2"><i class="fa-solid fa-cube text-pink"></i></span>
+                            <span>Sodium</span>
+                          </div>
+                          <span class="text-dark" id="sodium"></span>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane " id="pills-ChefsTips" role="tabpanel" aria-labelledby="pills-ChefsTips-tab">
+                  <div class="ChefsTips" id="chefs-tips">
+
+                    <div class="d-flex align-items-center">
+                      <i class="fa-solid fa-check-circle me-3 text-yellow2"></i>
+                      <p class=""></p>
+                    </div>
+
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="btn-try pt-2">
+              <button id="btn-try" class="text-white border-0 mt-2" onclick="showRandomMeal()">
+                <i class="fa-solid fa-rotate me-1 me-md-2"></i>Try Another Recipe
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,215 @@
+@media (min-width: 1400px) {
+    #food>.container-fluid>.row {
+        height: 100vh;
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1400px) {
+    #food>.container-fluid>.row {
+        height: 100vh;
+    }
+    nav .container-fluid,
+    #food>div.container-fluid {
+        padding-inline: 20px !important;;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1200px) {
+    nav .container-fluid,
+    #food>div.container-fluid {
+        padding-inline: 20px !important;;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 992px) {
+
+    nav .container-fluid,
+    #food>div.container-fluid {
+        padding-inline: 20px !important;;
+    }
+
+    nav .container-fluid .navbar-brand:first-of-type>div:last-of-type h1 {
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+    }
+
+    nav .container-fluid .navbar-brand:first-of-type>div:last-of-type p {
+        font-size: .75rem;
+        line-height: 1rem;
+    }
+
+    /******************************************************end*******************************************/
+
+    #food .container-fluid .row .meal-image .row i {
+        font-size: 1rem;
+    }
+
+    #food .container-fluid .row .meal-image .row span:last-of-type,
+    #food .container-fluid .row .content .meal-title p,
+    #food .container-fluid .row .meal-image .rounded-pill span:first-of-type,
+    #food .container-fluid .row .content #time-warning h3 {
+        font-size: .875rem;
+        line-height: 1.25rem;
+    }
+
+    #food .container-fluid .row .content .meal-title h2 {
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+
+    #food .container-fluid .row .meal-image .row span:first-of-type {
+        font-size: .75rem;
+        line-height: 1rem;
+    }
+
+     #food .container-fluid .row .meal-image .container {
+        padding: 13px 8px;
+
+    }
+
+    #food .container-fluid .row .meal-image .rounded-pill span:last-of-type,
+    #food .container-fluid .row .content #time-warning p,
+    #food .container-fluid .row .content .nav-tab .nav li a,
+    #food .container-fluid .row .content .nav-tab .tab-content .nutrition .row .meal-info>div div span:last-of-type {
+        font-size: .75rem;
+        line-height: 1rem;
+    }
+
+    #food .container-fluid .row .content .meal-title span {
+        padding: 12px;
+    }
+
+    #food .container-fluid .row .content .nav-tab .nav li a {
+        padding: 10px !important;
+    }
+
+    #food .container-fluid .row .meal-image .image {
+        height: 450px;
+    }
+
+    #food .container-fluid .row .content>div {
+        height: 100vh;
+    }
+
+    #food .container-fluid .row .content .nav-tab .tab-content .ingredients ul li div span:last-of-type,
+    #food .container-fluid .row .content .nav-tab .tab-content .instructions ul li div span:last-of-type,
+    #food .container-fluid .row .content .nav-tab .tab-content .nutrition .row .meal-info>div>span,
+    #food .container-fluid .row .content .nav-tab .tab-content .ChefsTips div {
+        font-size: 1rem;
+        line-height: 1.5rem;
+        background-color:aqua !important;
+    }
+ 
+
+}
+
+@media (max-width: 576px) {
+
+    nav .container-fluid,
+    #food>div.container-fluid {
+        padding-inline: 10px;
+    }
+
+    .navbar-collapse ul.navbar-nav {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        padding-left: 10px;
+    }
+
+    nav .container-fluid .collapse ul li a span {
+        display: flex;
+    }
+
+    nav .container-fluid .collapse ul li a i {
+        font-size: 16px;
+    }
+
+    nav .container-fluid .collapse ul li a div {
+        width: 35px;
+        height: 35px;
+    }
+
+    nav .container-fluid .navbar-brand:first-of-type>div:last-of-type h1 {
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+    }
+
+    nav .container-fluid .navbar-brand:first-of-type>div:last-of-type p {
+        font-size: .75rem;
+        line-height: 1rem;
+    }
+
+    /******************************************************end*******************************************/
+
+    #food .container-fluid .row .meal-image .row i {
+        font-size: 1rem;
+    }
+
+    #food .container-fluid .row .meal-image .row span:last-of-type,
+    #food .container-fluid .row .content .meal-title p,
+    #food .container-fluid .row .meal-image .rounded-pill span:first-of-type,
+    #food .container-fluid .row .content #time-warning h3 {
+        font-size: .875rem;
+        line-height: 1.25rem;
+    }
+
+    #food .container-fluid .row .content .meal-title h2 {
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+
+    #food .container-fluid .row .meal-image .row span:first-of-type {
+        font-size: .75rem;
+        line-height: 1rem;
+    }
+
+    #food .container-fluid .row .meal-image .container {
+        padding: 13px 8px;
+
+    }
+
+    #food .container-fluid .row .meal-image .rounded-pill span:last-of-type,
+    #food .container-fluid .row .content #time-warning p,
+    #food .container-fluid .row .content .nav-tab .nav li a,
+    #food .container-fluid .row .content .nav-tab .tab-content .nutrition .row .meal-info>div div span:last-of-type {
+        font-size: .75rem;
+        line-height: 1rem;
+    }
+
+    #food .container-fluid .row .content .meal-title span {
+        padding: 12px;
+    }
+
+    #food .container-fluid .row .content .nav-tab .nav li a {
+        padding: 10px !important;
+    }
+
+    #food .container-fluid .row .meal-image .image {
+        height: 450px;
+    }
+
+    #food .container-fluid .row .content>div {
+        height: 100vh;
+    }
+
+    #food .container-fluid .row .content .nav-tab .tab-content .ingredients ul li div span:last-of-type,
+    #food .container-fluid .row .content .nav-tab .tab-content .instructions ul li div span:last-of-type,
+    #food .container-fluid .row .content .nav-tab .tab-content .nutrition .row .meal-info>div>span,
+    #food .container-fluid .row .content .nav-tab .tab-content .ChefsTips div {
+        font-size: 1rem;
+        line-height: 1.5rem;
+    }
+    nav .collapse{
+        margin-top: 10px;
+        padding-top:10px ;
+    }
+    nav .collapse::after{
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: .0938rem;
+        top: 0;
+        right: 0;
+        background-color: #FFF6EA;
+    }
+}

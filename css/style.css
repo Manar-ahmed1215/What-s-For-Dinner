@@ -1,0 +1,464 @@
+:root {
+    --gray-color: #6A7282;
+    --gray-light-color: #F9FAFB;
+    --orange-light-color: #FFEDD4;
+    --orange-light2-color:#FFB86A;
+    --baig-color: #FFF9EB;
+    --orange-main-color: #FF6900;
+    --orange-main2-color: #F54A00;
+    --blue-main-color: #2B7FFF;
+    --blue-light-color: #DBEAFE;
+    --red-main-color: #FB2C36;
+    --red-main2-color: #9F0712;
+    --red-light-color: #FFE2E2;
+    --red-light2-color: #FEF2F2;
+    --yellow-main-color: #D08700;
+    --yellow-main2-color: #E17100;
+    --yellow-main3-color: #FFB900;
+    --yellow-light-color: #FEF9C2;
+    --yellow-light2-color: #FFFBEB;
+    --pink-main-color: #E60076;
+    --pink-light-color: #FCE7F3;
+    --gold-color: #FDC700;
+    --green-main-color: #00A63E;
+    --green-light-color: #DBFCE7;
+    --scroll-color: #FFD7CD;
+    --scrollhover-color: #B46653;
+
+}
+
+.text-orange2 {
+    color: var(--orange-main2-color);
+}
+
+.bg-orange {
+    background-color: var(--orange-light-color);
+}
+
+.text-orange {
+    color: var(--orange-main-color);
+}
+
+.bg-orangemain {
+    background-color: var(--orange-main--color);
+}
+
+.text-pink {
+    color: var(--pink-main-color);
+}
+
+.bg-pink {
+    background-color: var(--pink-light-color);
+}
+
+.text-yellow {
+    color: var(--yellow-main-color);
+}
+
+.text-yellow2 {
+    color: var(--yellow-main2-color);
+}
+
+.bg-yellow {
+    background-color: var(--yellow-light-color);
+}
+
+.bg-red {
+    background-color: var(--red-light-color);
+}
+
+.text-red {
+    color: var(--red-main-color);
+}
+
+.text-gray {
+    color: var(--gray-color);
+}
+
+.bg-gray {
+    background-color: var(--gray-color);
+}
+
+.text-blue {
+    color: var(--blue-main-color);
+}
+
+.bg-blue {
+    background-color: var(--blue-light-color);
+}
+
+.text-gold {
+    color: var(--gold-color);
+}
+
+.text-green {
+    color: var(--green-main-color);
+}
+
+.bg-green {
+    background-color: var(--green-light-color);
+}
+
+/***********************************************end color*********************************/
+nav {
+    box-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+}
+
+nav .container-fluid,
+#food>div.container-fluid {
+    padding-inline: 150px;
+}
+
+nav .container-fluid .navbar-brand:first-of-type>div:first-of-type {
+    background-image: linear-gradient(to right, #FF6000, #FC3A2E);
+    font-size: 18px;
+    padding: 10px 13px;
+    box-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+}
+
+nav .container-fluid .navbar-brand:first-of-type>div:last-of-type h1 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+}
+
+nav .container-fluid .navbar-brand:first-of-type>div:last-of-type p,
+#food .container-fluid .row .row span:first-of-type,
+#food .container-fluid .row .rounded-pill span:last-of-type {
+    font-size: .875rem;
+    line-height: 1.25rem;
+    font-weight: 400;
+    color: var(--gray-color);
+}
+
+nav .container-fluid .collapse ul li a div {
+    width: 45px;
+    height: 45px;
+    border: 3px solid var(--orange-light2-color);
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: none !important;
+}
+
+nav .container-fluid .collapse ul li a div img {
+    object-fit: cover;
+    transition: none !important;
+}
+
+.navbar-collapse {
+    transition: none !important;
+}
+
+nav .container-fluid .collapse ul li a i {
+    font-size: 18px;
+}
+
+nav .container-fluid .collapse ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav .container-fluid .collapse ul li a:hover span
+ {
+    color: var(--orange-main-color) !important;
+}
+nav .container-fluid .collapse ul li a:hover i {
+    color: var(--orange-main-color) !important;
+}
+
+nav .container-fluid .collapse ul li a span {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+    color: var(--gray-color);
+    display: none;
+}
+
+nav button.navbar-toggler span {
+    width: 20px !important;
+
+}
+
+nav button.navbar-toggler {
+    border: none !important;
+}
+
+nav button.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+
+/****************************end nav*******************************/
+ul li {
+    list-style: none;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+#food {
+    padding-block: 50px;
+    background-color: var(--orange-light-color);
+}
+
+#food>.container-fluid>.row {
+    border-radius: 30px;
+}
+
+#food .container-fluid .row .meal-image .image {
+    height: 100%;
+}
+
+#food .container-fluid .row .meal-image .image img {
+    object-fit: cover;
+}
+
+#food .container-fluid .row .meal-image .row i {
+    font-size: 20px;
+}
+
+#food .container-fluid .row .meal-image .row span:last-of-type {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 700;
+}
+
+
+#food .container-fluid .row .meal-image .container {
+    bottom: 5%;
+    right: 5%;
+    background-color: #FBF8F4;
+    padding-block: 20px;
+    border-radius: 10px;
+    width: 90%;
+}
+
+#food .container-fluid .row .meal-image .rounded-pill {
+    border-radius: 10px;
+    top: 3%;
+    left: 7%;
+    padding: 5px 10px;
+}
+
+#food .container-fluid .row .meal-image .rounded-pill span:first-of-type {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+}
+
+#food .container-fluid .row .content>div {
+    padding-block: 30px;
+}
+
+#food .container-fluid .row .content .rounded-pill {
+    font-size: .75rem;
+    line-height: 1rem;
+    font-weight: 600;
+    padding: 4px 9px;
+}
+
+#food .container-fluid .row .content .meal-title h2 {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    font-weight: 700;
+}
+
+#food .container-fluid .row .content .meal-title p {
+    font-size: 1.125rem;
+    line-height: 30px;
+    font-weight: 400;
+    color: var(--gray-color);
+}
+
+#food .container-fluid .row .content .meal-title span {
+    padding: 14px;
+    border-radius: 10px;
+    color: var(--orange-main2-color);
+    background-color: var(--orange-light-color);
+    font-size: 14px;
+}
+#food .container-fluid .row .content .meal-title > div:last-child {
+    white-space: nowrap;
+}
+
+#food .container-fluid .row .content #time-warning h3 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--red-main2-color);
+}
+
+#food .container-fluid .row .content #time-warning p {
+    font-size: .875rem;
+    line-height: 1.25rem;
+    font-weight: 400;
+}
+
+#food .container-fluid .row .content #time-warning>div {
+    padding: 15px;
+    border-radius: 10px;
+    background-color: var(--red-light2-color);
+    border-left: 5px solid var(--red-main-color);
+}
+
+#food .container-fluid .row .content .nav-tab .nav {
+    position: relative;
+}
+
+#food .container-fluid .row .content .nav-tab .nav::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 1px;
+    background-color: #E5E7EB;
+}
+
+
+#food .container-fluid .row .content .nav-tab .nav li .active {
+    color: var(--orange-main-color) !important;
+    border-bottom: 2px solid var(--orange-main-color);
+}
+
+#food .container-fluid .row .content .nav-tab .nav li {
+
+    transition: color 0.3s;
+}
+
+#food .container-fluid .row .content .nav-tab .nav li a {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+    padding-bottom: 10px;
+}
+
+#food .container-fluid .row .content .nav-tab .nav li a:hover {
+    color: black !important;
+    cursor: pointer;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .ingredients {
+    background-color: var(--baig-color);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .ingredients ul li div span:first-of-type {
+    background-color: var(--orange-main-color);
+    padding: 4px 8px;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .ingredients ul li div span:last-of-type,
+#food .container-fluid .row .content .nav-tab .tab-content .instructions ul li div span:last-of-type {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .ingredients ul li:not(:first-child) {
+    margin-top: 15px;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .instructions ul li:not(:first-child) {
+    margin-top: 25px;
+
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .instructions ul li div span:first-of-type {
+    font-size: 1.25rem;
+    line-height: 28px;
+    font-weight: 700;
+    background-color: var(--orange-main-color);
+    padding: 8px 15px;
+    border-radius: 10px;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .nutrition .row .meal-info>div {
+    background-color: var(--gray-light-color);
+    border-radius: 10px;
+    padding: 22px 20px;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .nutrition .row .meal-info>div div span.icon {
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .nutrition .row .meal-info>div div span:last-of-type {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 500;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .nutrition .row .meal-info>div>span {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    font-weight: 700;
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .ChefsTips div {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+    padding: 15px;
+    background-color: var(--yellow-light2-color);
+    border-radius: 15px;
+    border-left: .3125rem solid var(--yellow-main3-color);
+}
+
+#food .container-fluid .row .content .nav-tab .tab-content .ChefsTips div:not(:first-child) {
+    margin-top: 10px;
+}
+
+#pills-Ingredients,
+#pills-Instructions,
+#pills-Nutrition,
+#pills-ChefsTips {
+    overflow-y: auto;
+    height: 350px;
+}
+
+#pills-Ingredients::-webkit-scrollbar,
+#pills-Instructions::-webkit-scrollbar,
+#pills-Nutrition::-webkit-scrollbar,
+#pills-ChefsTips::-webkit-scrollbar,
+#food .container-fluid .row .content::-webkit-scrollbar {
+    width: 6px;
+}
+
+#pills-Ingredients::-webkit-scrollbar-thumb,
+#pills-Instructions::-webkit-scrollbar-thumb,
+#pills-Nutrition::-webkit-scrollbar-thumb,
+#pills-ChefsTips::-webkit-scrollbar-thumb,
+#food .container-fluid .row .content::-webkit-scrollbar-thumb {
+    background: var(--scroll-color);
+    border-radius: 10px;
+
+}
+
+#pills-Ingredients::-webkit-scrollbar-thumb:hover,
+#pills-Instructions::-webkit-scrollbar-thumb:hover,
+#pills-Nutrition::-webkit-scrollbar-thumb:hover,
+#pills-ChefsTips::-webkit-scrollbar-thumb:hover,
+#food .container-fluid .row .content::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollhover-color);
+}
+
+#food .container-fluid .row .content .btn-try button {
+    padding: 13px;
+    background-image: linear-gradient(to right, #FF6800, #FB2D36);
+    border-radius: 10px;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+}
+
+#food .container-fluid .row .content .btn-try button:hover {
+    transform: scale(1.01);
+}
